@@ -1,0 +1,38 @@
+<diagram program="umletino" version="15.1"><zoom_level>8</zoom_level><help_text>Space for diagram notes</help_text><element><id>UMLClass</id><coordinates><x>304</x><y>16</y><w>168</w><h>80</h></coordinates><panel_attributes>&lt;&lt;abstract&gt;&gt;
+User 
+-
++ id: number
++ name: string
+-
+ + getInfo(): string 
+</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>48</x><y>152</y><w>296</w><h>72</h></coordinates><panel_attributes>Member
+-
+- room: Room
+-
++ joinRoom(room: Room): void
++ leaveRoom(): void            </panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>32</x><y>320</y><w>296</w><h>152</h></coordinates><panel_attributes>Room
+-
++ id: number                 
++ name: string               
++ leader: Leader             
++ members: Member[]          
++ missions: Mission[]        
++ started: boolean        
+-
++ addMember(member: Member): void
++ removeMember(member: Member): void
++ startMission(mission: Mission): void
++ endMission(_mission: Mission): void </panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>456</x><y>344</y><w>296</w><h>96</h></coordinates><panel_attributes>Mission
+-
++id: number
++pokemon: string
++status: string
+-
++start()
++finish()</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>392</x><y>144</y><w>408</w><h>80</h></coordinates><panel_attributes>Leader
+-
++ createRoom(name: string): Room
++ startMission(room: Room, mission: Mission): void
++ reportResult(member: Member, mission: Mission,success: boolean, room: Room): void
++ endMission(room: Room, mission: Mission): void
+</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>320</x><y>376</y><w>152</w><h>24</h></coordinates><panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-</panel_attributes><additional_attributes>10;10;170;10</additional_attributes></element><element><id>Relation</id><coordinates><x>288</x><y>88</y><w>80</w><h>80</h></coordinates><panel_attributes>lt=&lt;&lt;&lt;-</panel_attributes><additional_attributes>80;10;10;80</additional_attributes></element><element><id>Relation</id><coordinates><x>400</x><y>88</y><w>56</w><h>72</h></coordinates><panel_attributes>lt=&lt;&lt;&lt;-</panel_attributes><additional_attributes>10;10;50;70</additional_attributes></element><element><id>Relation</id><coordinates><x>176</x><y>216</y><w>24</w><h>120</h></coordinates><panel_attributes>lt=&lt;&lt;&lt;&lt;-</panel_attributes><additional_attributes>10;130;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>296</x><y>216</y><w>160</w><h>120</h></coordinates><panel_attributes>lt=&lt;&lt;.</panel_attributes><additional_attributes>10;130;180;10</additional_attributes></element><element><id>Relation</id><coordinates><x>544</x><y>216</y><w>24</w><h>144</h></coordinates><panel_attributes>lt=&lt;&lt;.</panel_attributes><additional_attributes>10;160;10;10</additional_attributes></element></diagram>
